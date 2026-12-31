@@ -46,6 +46,8 @@ button.genis { width: 100%; min-height: 52px; font-size: 18px; }
 button.kot-dugme { background: rgb(10 22 42 / .28); color: #fff; border-color: rgb(255 255 255 / .42); }
 button.kot-dugme:hover { background: rgb(10 22 42 / .5); border-color: #fff; }
 
+.cep .kot-dugme, .cep .kot-dugme:hover { background: var(--kot-koyu); }   /* arkasından cebin dikişi görünmesin */
+
 /* Üst şerit: pantolonun kemeri */
 .kemer { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px max(24px, calc((100vw - 1320px) / 2)) 16px; background: var(--twill), var(--kot-koyu); color: #fff; }
 .kemer::after { content: ""; position: absolute; inset: auto 0 5px; height: 0; border-bottom: 2px dashed var(--dikis); }
